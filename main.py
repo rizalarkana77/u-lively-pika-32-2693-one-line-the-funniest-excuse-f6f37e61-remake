@@ -3,7 +3,8 @@
 
 Five alarms ring at dawn. The employee does not stir. Somewhere, a
 calm narrator is already describing the scene in a whisper, because
-that is apparently what my mornings have become: wildlife footage.
+that is apparently what my mornings have become: wildlife footage,
+narrated live, with my boss waiting at the other end of it.
 """
 
 import os
